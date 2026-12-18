@@ -18,26 +18,6 @@
   },
   "files": [
     {
-      "path": "README.md",
-      "bytes": 2968,
-      "sha256": "8609792e314c357731a0fcbd21edd287902b8d0cec97c9a6c961220a09800871"
-    },
-    {
-      "path": "RELEASE_NOTES.md",
-      "bytes": 2846,
-      "sha256": "2f09da905fd0d117a1aa8caf6659140debe2c9d6f16301f3438ba7260d223ffd"
-    },
-    {
-      "path": "RIGHTS_AND_LIMITATIONS.md",
-      "bytes": 759,
-      "sha256": "19bd90b07102c62cdedf070fd5acf60161b2ef756c739013eeaa5d4b82fedca7"
-    },
-    {
-      "path": "core/into_the_light_WIP_v33c.blend",
-      "bytes": 2416556,
-      "sha256": "59f2fa939fb5a97bd63e2d30bed11bff19244942416f4e237b8a6d43cb0fec80"
-    },
-    {
       "path": "previews/S3_v32_reference_f0456.png",
       "bytes": 359911,
       "sha256": "f947cfb796cb06159b4cf1269c0d34786528d23b4fe90af34454a66e06a749b6"
@@ -200,6 +180,13 @@
   ],
   "notes": [
     "Previews from earlier v32/v31 experiments are truthful internal diagnostic stills, not final candidate renders.",
-    "No 0B/0M or independent approval is claimed."
-  ]
+    "No 0B/0M or independent approval is claimed.",
+    "Repository is private incident-containment state; core blend withdrawn. Only PNG diagnostic previews and documentation remain."
+  ],
+  "candidate_included": false,
+  "candidate_withheld": {
+    "reason": "Post-publication independent scan found internal render-output relative path string in decompressed blend; repository made private immediately, blend removed; pending proper resanitization and reopen verification. No token/user/absolute path found.",
+    "internal_bytes": 2416556,
+    "internal_sha256": "59f2fa939fb5a97bd63e2d30bed11bff19244942416f4e237b8a6d43cb0fec80"
+  }
 }
