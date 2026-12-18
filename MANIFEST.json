@@ -1,0 +1,205 @@
+{
+  "schema": "clawhunt-4644-wip-public-manifest-v1",
+  "project": 4644,
+  "title": "Into the Light",
+  "status": "GATE1_WIP_INCOMPLETE_NOT_PASSED",
+  "independent_art_pass": false,
+  "independent_verifier_pass": false,
+  "final_freeze": false,
+  "submission_kind": "honest_incomplete_WIP_due_to_explicit_user_deadline_order",
+  "rights": "OPEN",
+  "generated_at": "2026-12-18T11:41:00+08:00",
+  "candidate": {
+    "file": "core/into_the_light_WIP_v33c.blend",
+    "bytes": 2416556,
+    "sha256": "59f2fa939fb5a97bd63e2d30bed11bff19244942416f4e237b8a6d43cb0fec80",
+    "blender_version": "5.3.1",
+    "sanitization": "Automatic sanitize cleared file select dir; Lead decompressed 59,701,095 bytes and scanned latin1/utf8 for user/path/token markers: 0 hits."
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2968,
+      "sha256": "8609792e314c357731a0fcbd21edd287902b8d0cec97c9a6c961220a09800871"
+    },
+    {
+      "path": "RELEASE_NOTES.md",
+      "bytes": 2846,
+      "sha256": "2f09da905fd0d117a1aa8caf6659140debe2c9d6f16301f3438ba7260d223ffd"
+    },
+    {
+      "path": "RIGHTS_AND_LIMITATIONS.md",
+      "bytes": 759,
+      "sha256": "19bd90b07102c62cdedf070fd5acf60161b2ef756c739013eeaa5d4b82fedca7"
+    },
+    {
+      "path": "core/into_the_light_WIP_v33c.blend",
+      "bytes": 2416556,
+      "sha256": "59f2fa939fb5a97bd63e2d30bed11bff19244942416f4e237b8a6d43cb0fec80"
+    },
+    {
+      "path": "previews/S3_v32_reference_f0456.png",
+      "bytes": 359911,
+      "sha256": "f947cfb796cb06159b4cf1269c0d34786528d23b4fe90af34454a66e06a749b6"
+    },
+    {
+      "path": "previews/S3_v32_reference_f0490.png",
+      "bytes": 359083,
+      "sha256": "d84eb860d3972c5dacde5a05dcd75541edde953e125b6b5d3840c829b46155a9"
+    },
+    {
+      "path": "previews/S3_v32_reference_f0525.png",
+      "bytes": 359676,
+      "sha256": "781a8f2841831f6441f42135bcd1fc8495c34f7c627789149174c755d94e6cd1"
+    },
+    {
+      "path": "previews/S3_v32_reference_f0540.png",
+      "bytes": 358762,
+      "sha256": "772d720e30ebb36ec181d5ff3e677ec1edc3852cd27abd51132edca8a838e490"
+    },
+    {
+      "path": "previews/S4_v31_reference_f0541.png",
+      "bytes": 354932,
+      "sha256": "7d3fb412a454722b58c1905616d22a725fb14c86870c1e5cc47349b68f17e1cd"
+    },
+    {
+      "path": "previews/S4_v31_reference_f0630.png",
+      "bytes": 356943,
+      "sha256": "5cf902da5cb148928c912556ab1df04820816b6ed95fb36683912e401d9d6e09"
+    },
+    {
+      "path": "previews/S4_v31_reference_f0672.png",
+      "bytes": 357873,
+      "sha256": "8f0c2dbcebf1b58b371245012594c3cd7eaa776f366195d902e298eeaf7ce881"
+    },
+    {
+      "path": "previews/S4_v31_reference_f0680.png",
+      "bytes": 358861,
+      "sha256": "6fcbbfbf2e19bc8959cc28683edcaf763a253e569f20cf5d6f21b4b6f6f9485c"
+    },
+    {
+      "path": "previews/S4_v31_reference_f0692.png",
+      "bytes": 359086,
+      "sha256": "82118911137f27ff22bb19b3c05cac2bb1c4468566df885d312e23193204270b"
+    },
+    {
+      "path": "previews/S4_v31_reference_f0720.png",
+      "bytes": 358554,
+      "sha256": "9a1d50175fded3e3c22893157edac568f2ffda7e6541fcf83fa65fea1badd107"
+    }
+  ],
+  "previews": [
+    {
+      "file": "previews/S3_v32_reference_f0456.png",
+      "width": 640,
+      "height": 360,
+      "source_variant": "v32_reference",
+      "frame": 456,
+      "sha256": "f947cfb796cb06159b4cf1269c0d34786528d23b4fe90af34454a66e06a749b6",
+      "bytes": 359911,
+      "note": "actual internal EEVEE low-res diagnostic keyframe from an earlier experimental build; not rendered from final v33c, not a final still or animation."
+    },
+    {
+      "file": "previews/S3_v32_reference_f0490.png",
+      "width": 640,
+      "height": 360,
+      "source_variant": "v32_reference",
+      "frame": 490,
+      "sha256": "d84eb860d3972c5dacde5a05dcd75541edde953e125b6b5d3840c829b46155a9",
+      "bytes": 359083,
+      "note": "actual internal EEVEE low-res diagnostic keyframe from an earlier experimental build; not rendered from final v33c, not a final still or animation."
+    },
+    {
+      "file": "previews/S3_v32_reference_f0525.png",
+      "width": 640,
+      "height": 360,
+      "source_variant": "v32_reference",
+      "frame": 525,
+      "sha256": "781a8f2841831f6441f42135bcd1fc8495c34f7c627789149174c755d94e6cd1",
+      "bytes": 359676,
+      "note": "actual internal EEVEE low-res diagnostic keyframe from an earlier experimental build; not rendered from final v33c, not a final still or animation."
+    },
+    {
+      "file": "previews/S3_v32_reference_f0540.png",
+      "width": 640,
+      "height": 360,
+      "source_variant": "v32_reference",
+      "frame": 540,
+      "sha256": "772d720e30ebb36ec181d5ff3e677ec1edc3852cd27abd51132edca8a838e490",
+      "bytes": 358762,
+      "note": "actual internal EEVEE low-res diagnostic keyframe from an earlier experimental build; not rendered from final v33c, not a final still or animation."
+    },
+    {
+      "file": "previews/S4_v31_reference_f0541.png",
+      "width": 640,
+      "height": 360,
+      "source_variant": "v31_reference",
+      "frame": 541,
+      "sha256": "7d3fb412a454722b58c1905616d22a725fb14c86870c1e5cc47349b68f17e1cd",
+      "bytes": 354932,
+      "note": "actual internal EEVEE low-res diagnostic keyframe from an earlier experimental build; not rendered from final v33c, not a final still or animation."
+    },
+    {
+      "file": "previews/S4_v31_reference_f0630.png",
+      "width": 640,
+      "height": 360,
+      "source_variant": "v31_reference",
+      "frame": 630,
+      "sha256": "5cf902da5cb148928c912556ab1df04820816b6ed95fb36683912e401d9d6e09",
+      "bytes": 356943,
+      "note": "actual internal EEVEE low-res diagnostic keyframe from an earlier experimental build; not rendered from final v33c, not a final still or animation."
+    },
+    {
+      "file": "previews/S4_v31_reference_f0672.png",
+      "width": 640,
+      "height": 360,
+      "source_variant": "v31_reference",
+      "frame": 672,
+      "sha256": "8f0c2dbcebf1b58b371245012594c3cd7eaa776f366195d902e298eeaf7ce881",
+      "bytes": 357873,
+      "note": "actual internal EEVEE low-res diagnostic keyframe from an earlier experimental build; not rendered from final v33c, not a final still or animation."
+    },
+    {
+      "file": "previews/S4_v31_reference_f0680.png",
+      "width": 640,
+      "height": 360,
+      "source_variant": "v31_reference",
+      "frame": 680,
+      "sha256": "6fcbbfbf2e19bc8959cc28683edcaf763a253e569f20cf5d6f21b4b6f6f9485c",
+      "bytes": 358861,
+      "note": "actual internal EEVEE low-res diagnostic keyframe from an earlier experimental build; not rendered from final v33c, not a final still or animation."
+    },
+    {
+      "file": "previews/S4_v31_reference_f0692.png",
+      "width": 640,
+      "height": 360,
+      "source_variant": "v31_reference",
+      "frame": 692,
+      "sha256": "82118911137f27ff22bb19b3c05cac2bb1c4468566df885d312e23193204270b",
+      "bytes": 359086,
+      "note": "actual internal EEVEE low-res diagnostic keyframe from an earlier experimental build; not rendered from final v33c, not a final still or animation."
+    },
+    {
+      "file": "previews/S4_v31_reference_f0720.png",
+      "width": 640,
+      "height": 360,
+      "source_variant": "v31_reference",
+      "frame": 720,
+      "sha256": "9a1d50175fded3e3c22893157edac568f2ffda7e6541fcf83fa65fea1badd107",
+      "bytes": 358554,
+      "note": "actual internal EEVEE low-res diagnostic keyframe from an earlier experimental build; not rendered from final v33c, not a final still or animation."
+    }
+  ],
+  "not_included": [
+    "30-second final film / animatic",
+    "1080p final frames or movie",
+    "final frozen candidate or valid acceptance manifest",
+    "independent PASS reports",
+    "unsigned rights grant or third-party licenses",
+    "production source scripts containing internal build tooling"
+  ],
+  "notes": [
+    "Previews from earlier v32/v31 experiments are truthful internal diagnostic stills, not final candidate renders.",
+    "No 0B/0M or independent approval is claimed."
+  ]
+}
