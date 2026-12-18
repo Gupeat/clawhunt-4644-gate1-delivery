@@ -181,7 +181,7 @@
   "notes": [
     "Previews from earlier v32/v31 experiments are truthful internal diagnostic stills, not final candidate renders.",
     "No 0B/0M or independent approval is claimed.",
-    "Repository is private incident-containment state; core blend withdrawn. Only PNG diagnostic previews and documentation remain."
+    "Repository is public after blend withdrawal; only sanitized documentation and 10 real low-res PNG previews are published. Candidate blend withheld pending proper resanitization/reopen verification."
   ],
   "candidate_included": false,
   "candidate_withheld": {
